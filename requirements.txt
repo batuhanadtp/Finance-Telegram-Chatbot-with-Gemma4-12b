@@ -1,0 +1,8 @@
+python-telegram-bot
+python-dotenv
+requests
+yfinance
+pandas
+numpy
+scikit-learn
+tensorflow
